@@ -12,6 +12,11 @@
   <img src="https://img.shields.io/badge/Experience-9%2B%20years-9085e9?style=flat-square" alt="9+ years">
 </p>
 
+<p align="center">
+  <a href="https://trohit920.github.io/#reel"><img src="assets/highlight-loop.gif" width="800" alt="A 28-second loop of eight projects running: agentic RAG refusing a prompt injection, an LLM uncertainty chart, POI rankings with explanations, the StreamRec API, Kursi Kushti gameplay, DawaSaathi's generic-medicine match, CabinSense driver monitoring and the pantograph design diagram."></a><br>
+  <sub>Eight projects re-run from scratch and recorded. <a href="https://trohit920.github.io/#reel">Watch the full 5-minute reel</a>.</sub>
+</p>
+
 ---
 
 ### What I do
