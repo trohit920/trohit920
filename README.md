@@ -109,6 +109,5 @@ English (fluent), Korean (professional working), Hindi (native)
 ---
 
 <p align="center">
-  <i>Open to AI engineering lead and manager roles, and senior technical roles — agentic systems, evaluation and reliability, or real-time vision.</i><br>
   <a href="https://trohit920.github.io">trohit920.github.io</a>
 </p>
